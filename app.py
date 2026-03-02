@@ -2,7 +2,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 # 设置页面标题
-st.title("我的 HTML 页面展示")
+st.title("")
 
 # 读取本地 HTML 文件内容
 def load_html_file(file_path):
